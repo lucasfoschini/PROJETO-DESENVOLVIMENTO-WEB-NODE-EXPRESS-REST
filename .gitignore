@@ -1,7 +1,8 @@
 node_modules/
 npm-debug.log*
 .env
-.env.*
+# allow .env.example to stay in the repo; don't ignore it
+!.env.example
 .DS_Store
 /dist/
 /build/
