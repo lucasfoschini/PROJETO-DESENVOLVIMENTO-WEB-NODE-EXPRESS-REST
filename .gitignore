@@ -1,0 +1,16 @@
+node_modules/
+npm-debug.log*
+.env
+.env.*
+.DS_Store
+/dist/
+/build/
+logs/
+*.log
+tmp_*.json
+tmp*.log
+.vscode/
+coverage/
+/*.tgz
+/.idea/
+/.cache/
